@@ -1,0 +1,34 @@
+<iframe hspace="0" vspace="0" marginheight="0" marginwidth="0" 
+src="http://markup.widgetserver.com/syndication/get_widget.html?
+  instructions=One%20of%20my%20favorite%20molecules...
+  &bgcolor=%2366FFCC
+  &Jmol_file=http%3A%2%2Fnetfiles.uiuc.edu%2Fjsmoore%2Fwww%2FJmolpages%2Fcaffeine.xyz
+  &widget.appId=4e4d1afb-565c-4d70-9c6e-8c1c8b2894b3
+  &widget.regId=56b796d2-1b71-42ae-bcc1-ccc14fab461d
+  &widget.friendlyId=microjmol
+  &widget.name=MicroJmol
+  &widget.token=4ea9b00c1b2c22e17a88ba756153e71526921144000001246889ecdf
+  &widget.id=0
+  &widget.location=http%3A%2F%2Fwww.widgetbox.com%2Fwidget%2Fmicrojmol
+  &widget.timestamp=1255889032432
+  &widget.serviceLevel=0
+  &widget.provServiceLevel=0
+  &widget.instServiceLevel=0
+  &widget.width=150
+  &widget.height=150
+  &widget.wrapper=JAVASCRIPT
+  &widget.isAdFriendly=true
+  &widget.isAdEnabled=true
+  &widget.adChannels=137%3D125x125
+  &widget.adPlacement=
+  &widget.output=htmlcontent
+  " 
+border="0" 
+id="widgetbox_widget_iframe_0" 
+name="widgetbox_widget_iframe_0" 
+frameborder="0" 
+height="150" 
+width="150"
+scrolling="no" 
+>
+</iframe>
